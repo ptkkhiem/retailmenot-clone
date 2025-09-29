@@ -1,0 +1,35 @@
+[
+  {
+    "id": "p1",
+    "title": "Pro Hosting 1TB",
+    "category": "Hosting",
+    "description": "Fast hosting with 1TB space",
+    "expires": "2025-12-31",
+    "merchant": "Hostify",
+    "code": "HOST50",
+    "link": "https://merchant.example/offer/pro-hosting",
+    "logo": "/logo-hostify.png"
+  },
+  {
+    "id": "p2",
+    "title": "SEO Toolkit",
+    "category": "Tools",
+    "description": "Complete SEO toolkit",
+    "expires": "2025-11-30",
+    "merchant": "RankUp",
+    "code": "SEO30",
+    "link": "https://merchant.example/offer/seo-toolkit",
+    "logo": "/logo-rankup.png"
+  },
+  {
+    "id": "p3",
+    "title": "Ecommerce Builder",
+    "category": "E-Commerce",
+    "description": "Build your online store",
+    "expires": "2025-10-15",
+    "merchant": "StorePro",
+    "code": "STORE20",
+    "link": "https://merchant.example/offer/storepro",
+    "logo": "/logo-storepro.png"
+  }
+]
